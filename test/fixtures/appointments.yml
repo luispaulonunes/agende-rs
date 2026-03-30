@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  service_name: MyString
+  appointment_date: 2026-03-27 16:22:06
+  user: one
+  address: MyString
+  latitude: 1.5
+  longitude: 1.5
+
+two:
+  service_name: MyString
+  appointment_date: 2026-03-27 16:22:06
+  user: two
+  address: MyString
+  latitude: 1.5
+  longitude: 1.5

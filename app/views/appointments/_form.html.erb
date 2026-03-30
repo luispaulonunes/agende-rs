@@ -1,0 +1,20 @@
+<%= form_with(model: appointment, class: "contents") do |form| %>
+  <div class="mb-3">
+    <%= form.label :service_name, "Nome do Serviço", class: "form-label" %>
+    <%= form.text_field :service_name, class: "form-control", placeholder: "Ex: Corte de Cabelo" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :appointment_date, "Data e Hora", class: "form-label" %>
+    <%= form.datetime_select :appointment_date, {}, class: "form-select d-inline-block w-auto" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :address, "Endereço Completo", class: "form-label" %>
+    <%= form.text_field :address, class: "form-control", placeholder: "Rua, Número, Cidade - RS" %>
+  </div>
+
+  <div class="mt-4">
+    <%= form.submit "Confirmar Agendamento", class: "btn btn-success w-100" %>
+  </div>
+<% end %>

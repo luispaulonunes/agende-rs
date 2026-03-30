@@ -1,0 +1,15 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  username: postgres
+  password: ABCabc1192907@
+  host: localhost
+
+development:
+  <<: *default
+  database: agende_rs_development
+
+test:
+  <<: *default
+  database: agende_rs_test
