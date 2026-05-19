@@ -93,7 +93,7 @@ GEM
     bundler-audit (0.9.3)
       bundler (>= 1.2.0)
       thor (~> 1.0)
-    capistrano (3.20.0)
+    capistrano (3.20.1)
       airbrussh (>= 1.0.0)
       i18n
       rake (>= 10.0.0)
@@ -276,7 +276,7 @@ GEM
       tsort (>= 0.2)
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
-    rake (13.3.1)
+    rake (13.4.2)
     rdoc (7.2.0)
       erb
       psych (>= 4.0.0)
@@ -394,7 +394,7 @@ DEPENDENCIES
   bootsnap
   brakeman
   bundler-audit
-  capistrano (~> 3.11)
+  capistrano (~> 3.20)
   capistrano-rails
   capybara
   debug

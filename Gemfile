@@ -69,13 +69,13 @@ gem 'geocoder'
 
 # Automação de deploy (Capistrano)
 group :development do
-  gem 'capistrano', '~> 3.11'
+  gem 'capistrano', '~> 3.20'
   gem 'capistrano-rails'
 end
 
 # Automação de deploy (Capistrano)
 group :development do
-  gem 'capistrano', '~> 3.11'
+  gem 'capistrano', '~> 3.20'
   gem 'capistrano-rails'
 end
 
